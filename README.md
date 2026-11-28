@@ -4,8 +4,12 @@ One of the common challenges in manufacturing environments is the premature fail
 
 # Dataset description
 
-The dataset used for this project was originally created by researchers at the University of Ottawa.  The researchers collected sensor measurements on 20 bearing samples using a test rig to mount the bearings to a motor shaft.  The types of sensor data collected are vibration, acoustic, and temperature differential using an accelerometer, microphone, and thermocouples respectively.  The dataset consists of 60 .csv files, with each file representing a bearing sample in either a healthy, developing fault, or faulted state.  Each file utilizes a standard naming convention for descriptive labeling (i.e. "fault type-bearing sample number-bearing state").  Therefore, there are 20 files representing all 20 bearings in their healthy state.  The remaining 40 files are split evenly between developing fault and faulted states.  The table below was provided by the researchers to associate this naming convention to a bearing sample, fault type, and fault state. Leading letters H, I, O, B, and C represent the healthy, inner race fault, outer race fault, ball fault, and cage fault states respectively. 
+The dataset used for this project was originally created by researchers at the University of Ottawa.  The researchers collected sensor measurements on 20 bearing samples using a test rig to mount the bearings to a motor shaft.  The types of sensor data collected are vibration, acoustic, and temperature differential using an accelerometer, microphone, and thermocouples respectively.  The dataset consists of 60 .csv files, with each file representing a bearing sample in either a healthy, developing fault, or faulted state.  Each file utilizes a standard naming convention for descriptive labeling (i.e. "fault type-bearing sample number-bearing state").  Therefore, there are 20 files representing all 20 bearings in their healthy state.  The remaining 40 files are split evenly between developing fault and faulted states.  The table below was provided by the researchers to associate this naming convention to a bearing sample, fault type, and fault state. Leading letters H, I, O, B, and C represent the healthy, inner race fault, outer race fault, ball fault, and cage fault states respectively.  Each file represents a measurement period of 10 seconds with a measurement frequency of 42,000 Hz.  The granularity of this measurement lends itself well to identifying patterns in sensor data and potentially to developing a predictive model for bearing failure.
+
+![Bearing_Dataset](images/Bearing_Dataset_Table.png)
 # Workflow diagram
+
+
 # Key visualizations
 # Model comparison
 # Results
