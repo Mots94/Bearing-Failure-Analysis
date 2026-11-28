@@ -9,7 +9,8 @@ The dataset used for this project was originally created by researchers at the U
 ![Bearing_Dataset](images/Bearing_Dataset_Table.png)
 # Workflow diagram
 
-
+This project generally followed the workflow set out in the chart below.  Minor revisions were made to the workflow as more insight was gained during the course of the project.  For example, the original workflow did not include engineering of the target variable because it was not initially clear whether this was included in the dataset.  The data cleaning stage of the project indicated that this step was necessary, so it was included in the workflow diagram.
+![Work_Flow](images/Bearing_Analysis_Project_Flow.png)
 # Key visualizations
 # Model comparison
 # Results
